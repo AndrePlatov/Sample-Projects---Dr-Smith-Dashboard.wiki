@@ -8,4 +8,4 @@ After spending two hours researching "Patient Plus" and its integration capabili
 
 First, being an open source product, Mr Platov would have more insights into how "Patient Plus" works, which can be a great integration benefit (though it not always is). The fact that Patient Plus exposes its appointment data via REST over HTTP allows Mr PLatov to concentrate his efforts on the dashboard and not worry much about how to get appointments from the EMR.
 
-Last, but not least, is the security protocol used by "Patient Plus"
+Last, but not least, is the security protocol used by "Patient Plus". Oauth 2.0 is a big improvement over OAuth 1.0 with which Mr Platov had some experience, it was a challenging protocol to use. OAuth 2.0 is "developer-friendly" which raises the success chances of the project.
