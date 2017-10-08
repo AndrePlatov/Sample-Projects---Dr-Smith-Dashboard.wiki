@@ -10,4 +10,12 @@ First, being an open source product, Mr Platov would have more insights into how
 
 Last, but not least, is the security protocol used by "Patient Plus". OAuth 2.0 is a big improvement over OAuth 1.0 with which Mr Platov had some experience, it was a challenging protocol to use. OAuth 2.0 is "developer-friendly" which raises the success chances of the project.
 
-...
+Having found all that information, Mr. Platov still does not feel confident enough to complete the project. After all, Mr. Platov has not worked with "Patient Plus" before and OAuth 2.0 needs to be learned first.
+
+While trying to decide on how to proceed with the RFP, Mr. Platov chooses to prototype getting the Appointment data from "Patient Plus", as he still has time to respond to Dr. Smith.
+
+Then, thanks to the open source nature of Patient Plus, Mr. Platov successfully sets up his own Patient Plus EMR. The whole process takes another two hours, thanks to clear development installation guide. Another green light for the project. Next, Mr. Platov generates an "Application Programming Interface" document for Appointments which he then uses to create a "client" application, which will try to access the Appointment data from Patient Plus. That takes him another hour.
+
+Mr. Platov configures the client application to connect to Patient Plus. He then activates a method in client application to get data from Patient Plus and ... it works! Great!! Mr. Platov performs a few more requests to his Patient Plus, they all work and Mr. Platov now knows that he can integrate with Patient Plus and do what the project asks for.
+
+With that new knowledge gained from prototyping Mr. Platov is confident in his abilities to deliver the project and sends Dr. Smith his RFP response.
