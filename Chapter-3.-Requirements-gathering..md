@@ -32,6 +32,6 @@ Data to be reported on:
 * cancelled appointments
 * no-show appointments
 
-All reports mus be visual.
+All reports must be visual.
 
 Mr. Platov noted that these reports were all "operational" reports.
